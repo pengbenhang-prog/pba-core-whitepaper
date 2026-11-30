@@ -8,11 +8,18 @@ Author: Peng Benhang
 Date: 30 November 2026  
 Version: Version 1.0
 
-This repository contains the English technical whitepaper for PBA Core. It compares the design with the Bitcoin whitepaper, explains the construction in plain language, and reproduces the complete source code in Appendix A.
+This repository contains the English technical whitepaper for PBA Core. It compares the design with the Bitcoin whitepaper, explains the construction in plain language, and links to the complete source code in `code/`.
 
 ## Read the paper
 
-- [PBA Core Whitepaper (English, Markdown)](whitepaper/PBA_Core_Whitepaper_EN_20261130.md)
+- [PBA Core Whitepaper (English, cover and contents)](whitepaper/PBA_Core_Whitepaper_EN_20261130.md)
+
+The GitHub reading edition is split into four pages so that a browser can render it comfortably:
+
+1. [Abstract and the Bitcoin skeleton](whitepaper/01_abstract_and_bitcoin.md)
+2. [PBA design, dual keys, and private-key sealing](whitepaper/02_design_and_keys.md)
+3. [The chain, anchoring, AI agent cards, and security](whitepaper/03_chain_agents_security.md)
+4. [Implementation, comparison, limitations, and Appendix A](whitepaper/04_implementation_and_comparison.md)
 
 ## What PBA Core is
 
@@ -27,7 +34,7 @@ PBA Core is a single-machine, verifiable personal/application-chain kernel and i
 
 ## Code and checksums
 
-The paper's Appendix A contains all 10 Python files and the requirements file, 72,955 bytes and 1,863 lines. Table A.1 gives the SHA-256 of each file. The code is reproduced verbatim, including the original Chinese comments; that is why the checksums still match.
+The repository contains all 10 Python files and the requirements file, 72,955 bytes and 1,863 lines, under [code/](code). Table A.1 in the paper gives the byte count, line count, and SHA-256 of each file. The files are copied verbatim, including the original Chinese comments; that is why the checksums still match. The local Word edition contains the same code inline in Appendix A.
 
 ## Scope and limits
 
@@ -39,4 +46,12 @@ PBA Core has no peer-to-peer network, no consensus, no difficulty adjustment, no
 README.md
 whitepaper/
   PBA_Core_Whitepaper_EN_20261130.md
+  01_abstract_and_bitcoin.md
+  02_design_and_keys.md
+  03_chain_agents_security.md
+  04_implementation_and_comparison.md
+code/
+  pba_core/
+  test_pba_core.py
+  requirements.txt
 ```
